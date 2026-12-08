@@ -1,0 +1,158 @@
+# Dark Souls Access elevators and ladders, made by tools\lifts.py. kind (E elevator, L ladder) | x z | bottom y | top y | name
+E | 301.10 545.60 | 288.40 | 363.00 | the Duke's Archives, the tower elevator
+E | 244.20 488.70 | 202.50 | 275.00 | the Duke's Archives, the elevator by the stairs
+E | -7.22 106.79 | -44.65 | 28.25 | Firelink Shrine to Undead Parish
+E | 122.66 125.82 | -318.29 | -251.63 | Quelaag's Domain to the Demon Ruins
+E | 78.00 256.00 | 24.70 | 73.50 | Sen's Fortress
+E | 243.50 255.00 | 131.00 | 178.00 | Anor Londo, the rotating elevator
+E | -55.00 50.00 | -136.50 | -74.00 | Firelink Shrine to New Londo Ruins
+E | 176.56 -84.63 | -166.50 | -78.60 | New Londo Ruins to Darkroot Garden
+E | 92.67 -27.58 | -170.40 | -151.00 | New Londo Ruins, the floodgate
+E | 100.34 59.12 | -163.00 | -143.20 | New Londo Ruins, the cathedral
+E | 869.42 936.07 | -447.60 | -404.60 | Elevator, Oolacile
+E | 1007.55 908.25 | -399.30 | -344.50 | Elevator, Oolacile
+E | 981.70 795.50 | -328.60 | -303.40 | Elevator, Oolacile
+E | 984.01 773.70 | -328.80 | -308.09 | Elevator, Oolacile
+E | 980.98 816.50 | -489.60 | -328.60 | Elevator, Oolacile
+L | -232.44 -33.94 | -175.66 | -112.66 | Ladder, Blighttown
+L | -267.25 21.81 | -181.30 | -118.30 | Ladder, Blighttown
+L | -253.74 0.32 | -180.47 | -117.47 | Ladder, Blighttown
+L | -264.63 8.44 | -181.44 | -118.44 | Ladder, Blighttown
+L | -198.34 52.38 | -192.44 | -129.44 | Ladder, Blighttown
+L | -199.26 66.68 | -220.26 | -157.26 | Ladder, Blighttown
+L | -124.31 52.44 | -199.64 | -136.64 | Ladder, Blighttown
+L | -206.81 81.69 | -202.36 | -139.36 | Ladder, Blighttown
+L | -223.99 72.12 | -210.31 | -147.31 | Ladder, Blighttown
+L | -205.59 72.46 | -193.82 | -130.82 | Ladder, Blighttown
+L | -261.58 54.20 | -184.16 | -121.16 | Ladder, Blighttown
+L | -266.28 73.66 | -196.30 | -133.30 | Ladder, Blighttown
+L | -245.45 79.91 | -196.45 | -133.45 | Ladder, Blighttown
+L | -260.90 70.06 | -205.44 | -142.44 | Ladder, Blighttown
+L | -197.25 75.57 | -237.63 | -174.63 | Ladder, Blighttown
+L | -226.27 90.67 | -243.07 | -180.07 | Ladder, Blighttown
+L | -229.75 101.70 | -261.10 | -198.10 | Ladder, Blighttown
+L | -233.29 107.82 | -271.87 | -208.87 | Ladder, Blighttown
+L | -239.40 116.60 | -274.39 | -211.39 | Ladder, Blighttown
+L | -167.39 72.60 | -208.39 | -145.39 | Ladder, Blighttown
+L | -162.36 72.77 | -203.19 | -140.19 | Ladder, Blighttown
+L | -192.22 77.24 | -219.65 | -156.65 | Ladder, Blighttown
+L | -169.62 88.92 | -229.93 | -166.93 | Ladder, Blighttown
+L | -152.73 75.85 | -231.34 | -168.34 | Ladder, Blighttown
+L | -146.11 79.85 | -226.67 | -163.67 | Ladder, Blighttown
+L | -155.93 104.82 | -275.70 | -212.70 | Ladder, Blighttown
+L | -161.45 106.63 | -275.70 | -212.70 | Ladder, Blighttown
+L | -158.05 86.09 | -269.09 | -206.09 | Ladder, Blighttown
+L | -243.68 -8.71 | -181.30 | -118.30 | Ladder, Blighttown
+L | -195.91 64.87 | -229.10 | -166.10 | Ladder, Blighttown
+L | -226.91 87.69 | -196.29 | -133.29 | Ladder, Blighttown
+L | -211.23 73.62 | -206.96 | -143.96 | Ladder, Blighttown
+L | -287.23 59.37 | -196.80 | -133.80 | Ladder, Blighttown
+L | -286.65 48.27 | -205.82 | -142.82 | Ladder, Blighttown
+L | -204.47 81.81 | -239.45 | -176.45 | Ladder, Blighttown
+L | -247.14 91.65 | -250.00 | -187.00 | Ladder, Blighttown
+L | -149.00 63.62 | -199.58 | -136.58 | Ladder, Blighttown
+L | -185.52 71.78 | -207.51 | -144.51 | Ladder, Blighttown
+L | -173.14 81.14 | -219.57 | -156.57 | Ladder, Blighttown
+L | -147.89 85.05 | -236.59 | -173.59 | Ladder, Blighttown
+L | -145.78 84.28 | -236.59 | -173.59 | Ladder, Blighttown
+L | -153.81 74.23 | -264.33 | -201.33 | Ladder, Blighttown
+L | -152.00 75.58 | -264.33 | -201.33 | Ladder, Blighttown
+L | -157.94 102.79 | -275.32 | -212.32 | Ladder, Blighttown
+L | -161.36 103.86 | -275.24 | -212.24 | Ladder, Blighttown
+L | -161.59 100.48 | -274.73 | -211.73 | Ladder, Blighttown
+L | -159.92 99.90 | -274.82 | -211.82 | Ladder, Blighttown
+# ladders: R | foot x y z | top x y z | where
+R | -128.16 -81.13 -18.46 | -128.16 -78.33 -17.72 | the Depths
+R | 13.70 4.73 -11.09 | 13.10 13.53 -11.70 | Undead Burg
+R | -2.97 22.80 27.54 | -2.97 26.29 28.89 | Undead Parish
+R | -10.55 16.75 31.36 | -10.56 22.80 29.89 | Undead Parish
+R | 12.20 37.36 69.09 | 13.14 43.33 69.09 | Undead Parish
+R | 15.49 43.33 69.09 | 16.30 47.90 69.10 | Undead Parish
+R | 12.11 50.27 132.86 | 12.85 66.52 132.85 | Undead Parish
+R | 10.76 66.53 142.84 | 10.65 75.51 142.05 | Undead Parish
+R | -44.72 -24.66 -40.47 | -45.11 -12.61 -39.79 | Undead Burg
+R | -2.97 -10.02 -62.79 | -3.47 -0.27 -63.62 | Undead Burg
+R | -11.24 -19.95 -108.92 | -10.67 5.48 -109.11 | Undead Burg
+R | -71.88 -28.87 -24.95 | -72.33 -23.07 -24.23 | Undead Burg
+R | 6.71 -4.51 -100.15 | 6.13 -1.56 -99.64 | Undead Burg
+R | 48.96 15.85 -117.13 | 49.92 24.86 -116.92 | Undead Burg
+R | 5.41 64.42 875.09 | 5.41 68.59 874.47 | the Painted World of Ariamis
+R | -18.56 49.20 924.77 | -17.88 57.66 924.72 | the Painted World of Ariamis
+R | 9.84 66.83 881.72 | 9.31 76.10 881.72 | the Painted World of Ariamis
+R | -2.24 49.33 903.93 | -2.49 55.33 902.86 | the Painted World of Ariamis
+R | 160.01 -70.45 -180.98 | 160.99 -33.30 -179.36 | New Londo Ruins
+R | 172.43 -31.15 -145.36 | 171.64 -19.87 -144.71 | New Londo Ruins
+R | 860.01 -370.45 719.02 | 860.97 -344.40 721.07 | Oolacile
+R | 1054.68 -306.20 768.80 | 1054.71 -300.12 767.66 | Oolacile
+R | 997.28 -389.36 878.97 | 997.28 -382.85 878.23 | Oolacile
+R | 34.78 -116.51 290.59 | 35.75 -111.86 291.13 | the Catacombs
+R | 41.74 -118.83 297.37 | 41.64 -106.43 296.48 | the Catacombs
+R | 60.69 -133.44 254.53 | 59.78 -121.99 254.52 | the Catacombs
+R | 68.18 -133.44 250.69 | 69.11 -121.80 250.69 | the Catacombs
+R | 72.71 -119.15 240.43 | 72.69 -107.61 241.32 | the Catacombs
+R | 48.22 -139.32 291.97 | 46.95 -131.49 291.97 | the Catacombs
+R | 53.02 -151.51 300.89 | 53.00 -139.32 299.82 | the Catacombs
+R | 39.52 -165.62 139.36 | 39.52 -160.45 138.45 | the Catacombs
+R | 41.19 -160.45 134.66 | 42.03 -157.35 134.59 | the Catacombs
+R | 32.77 -109.95 170.07 | 31.75 -103.34 170.17 | the Catacombs
+R | 50.07 -167.13 104.09 | 49.98 -164.18 105.03 | the Catacombs
+R | 54.76 -170.29 102.05 | 54.04 -167.13 102.13 | the Catacombs
+R | 98.17 -199.86 95.55 | 97.22 -195.61 95.61 | the Tomb of the Giants
+R | 66.20 -185.36 106.90 | 65.03 -170.26 106.56 | the Tomb of the Giants
+R | 82.92 -204.98 116.92 | 83.44 -193.20 117.34 | the Tomb of the Giants
+R | 91.81 -225.41 8.17 | 92.53 -221.45 8.31 | the Tomb of the Giants
+R | 79.77 -196.10 126.72 | 79.24 -193.22 126.55 | the Tomb of the Giants
+R | 80.51 -200.99 132.24 | 80.85 -196.10 130.93 | the Tomb of the Giants
+R | -324.65 -235.44 131.47 | -325.28 -227.47 131.86 | the Great Hollow
+R | -313.91 -315.73 118.21 | -313.84 -295.66 118.67 | the Great Hollow
+R | -318.61 -333.24 122.94 | -317.43 -315.81 122.31 | the Great Hollow
+R | -331.01 -343.23 103.52 | -330.40 -331.45 104.46 | Ash Lake
+R | -228.65 -110.49 -36.08 | -228.84 -95.20 -37.33 | the Depths
+R | -228.94 -115.42 -32.99 | -228.14 -110.61 -33.22 | the Depths
+R | -254.82 -130.35 30.38 | -254.82 -121.11 31.75 | Blighttown
+R | -250.37 -133.29 64.03 | -249.93 -128.54 62.77 | Blighttown
+R | -258.50 -136.34 70.93 | -258.82 -130.48 71.94 | Blighttown
+R | -256.64 -127.92 53.39 | -256.35 -123.97 52.67 | Blighttown
+R | -289.87 -147.23 55.69 | -289.29 -137.06 56.15 | Blighttown
+R | -220.99 -146.69 74.81 | -222.13 -131.57 74.70 | Blighttown
+R | -211.20 -146.69 78.84 | -211.27 -142.34 79.91 | Blighttown
+R | -218.39 -149.62 83.80 | -217.23 -142.97 83.83 | Blighttown
+R | -199.52 -160.01 64.96 | -200.87 -154.30 64.96 | Blighttown
+R | -200.79 -141.41 54.32 | -200.80 -132.40 53.46 | the Depths
+R | -152.19 -160.86 68.42 | -152.30 -156.76 67.78 | Blighttown
+R | -158.94 -142.96 72.91 | -158.11 -139.10 72.67 | the Depths
+R | -164.21 -148.16 70.59 | -162.96 -142.99 70.33 | Blighttown
+R | -153.73 -156.77 66.32 | -154.65 -148.19 67.01 | Blighttown
+R | -151.96 -160.86 69.77 | -152.30 -156.76 67.78 | Blighttown
+R | -152.30 -156.76 67.78 | -154.65 -148.19 67.01 | Blighttown
+R | -151.68 -164.51 70.90 | -151.96 -160.86 69.77 | Blighttown
+R | -150.90 -209.22 84.41 | -151.09 -204.20 83.57 | Blighttown
+R | -172.68 -166.77 82.44 | -172.64 -159.31 81.58 | Blighttown
+R | -171.73 -166.78 83.53 | -172.64 -159.31 81.58 | Blighttown
+R | -172.06 -170.00 84.66 | -171.73 -166.78 83.53 | Blighttown
+R | -195.15 -168.21 76.17 | -194.39 -159.40 76.20 | Blighttown
+R | -197.46 -177.06 73.09 | -196.70 -168.19 73.09 | Blighttown
+R | -225.14 -188.54 93.12 | -225.17 -183.06 92.19 | Blighttown
+R | -225.34 -182.45 87.56 | -224.55 -179.00 87.56 | Blighttown
+R | -226.69 -193.82 99.50 | -227.75 -188.60 97.49 | Blighttown
+R | -225.51 -201.24 99.47 | -226.69 -193.82 99.50 | Blighttown
+R | -227.68 -193.82 98.41 | -227.75 -188.60 97.49 | Blighttown
+R | -175.33 -166.93 30.46 | -175.63 -159.60 29.45 | the Depths
+R | -143.48 -171.94 86.11 | -144.04 -166.31 85.10 | Blighttown
+R | -206.64 -142.42 85.90 | -206.68 -137.19 86.82 | Blighttown
+R | -207.97 -212.36 59.03 | -208.64 -209.34 59.03 | Blighttown
+R | 74.50 59.40 243.90 | 74.50 68.41 244.88 | Sen's Fortress
+R | 70.25 30.20 213.29 | 70.25 45.40 212.40 | Sen's Fortress
+R | 70.25 8.20 220.32 | 70.25 30.20 218.55 | Sen's Fortress
+R | 93.26 13.50 269.12 | 93.12 21.00 270.11 | Sen's Fortress
+R | 263.03 129.20 312.98 | 262.28 135.50 312.98 | Anor Londo
+R | 342.50 129.20 305.50 | 343.25 135.50 305.50 | Anor Londo
+R | 74.47 -150.00 50.35 | 75.01 -142.37 49.75 | New Londo Ruins
+R | 59.56 -146.95 -11.32 | 60.38 -135.71 -11.32 | New Londo Ruins
+R | 121.38 -171.29 -25.06 | 121.43 -151.83 -24.09 | the Tomb of the Giants
+R | 322.31 277.67 594.82 | 321.71 299.62 594.22 | the Duke's Archives
+R | 395.22 229.63 541.44 | 393.98 241.82 542.02 | the Duke's Archives
+R | 387.79 276.76 581.68 | 387.17 292.74 582.34 | the Duke's Archives
+R | 303.35 264.58 630.96 | 304.10 271.66 630.12 | the Duke's Archives
+R | -0.41 189.52 22.41 | 0.12 195.99 21.72 | the Northern Undead Asylum
+R | -7.43 182.26 -6.80 | -7.44 187.58 -5.89 | the Northern Undead Asylum

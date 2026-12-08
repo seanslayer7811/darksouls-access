@@ -1,0 +1,11 @@
+# Dark Souls Access locked doors, made by tools\locks.py.
+# door x y z | open flags | key IDs | key name | key x y z | key pickup flag | how
+-121.15 -74.14 -12.98 | 61000500,11000120 | 2018,2100 | Sewer Chamber Key | -129.45 -81.15 -32.63 | 51000240 | It lies at the spot the beacons lead to: pick it up.
+63.54 -38.25 -113.59 | 61010505,11010192 | 2019,2100 | Watchtower Basement Key | 199.60 33.06 67.30 | 51200140 | It lies at the spot the beacons lead to: pick it up.
+-19.05 9.46 -102.32 | 61010511,11010172 | 2001,0 | Basement Key | 7.55 20.50 44.11 | 51010140 | It lies at the spot the beacons lead to: pick it up.
+98.43 -151.95 -26.12 | 61600110,11600110 | 2013,0 | Key to the Seal | 61.37 -135.89 10.93 | 0 | Ingward, the healer at the top of the tower, gives it: talk to him with the action button.
+378.90 269.86 573.20 | 61700311,11700311 | 2020,0 | Archive Prison Extra Key | 407.29 244.81 596.06 | 51700210 | It lies at the spot the beacons lead to: pick it up.
+424.75 259.75 544.39 | 61700313,11700311 | 2020,0 | Archive Prison Extra Key | 407.29 244.81 596.06 | 51700210 | It lies at the spot the beacons lead to: pick it up.
+372.82 229.59 532.79 | 61700320,11700320 | 2006,0 | Archive Tower Giant Cell Key | 300.59 277.59 606.94 | 51700590 | It lies at the spot the beacons lead to: pick it up.
+14.99 208.41 -21.60 | 61810104,11810104 | 2016,0 | Undead Asylum F2 West Key | -24.60 -39.02 94.00 | 51020210 | It lies at the spot the beacons lead to: pick it up.
+-8.60 208.43 -8.65 | 61810106,11810106 | 2012,0 | Undead Asylum F2 East Key | -10.14 200.64 8.74 | 0 | Oscar, the wounded knight, gives it: talk to him with the action button.

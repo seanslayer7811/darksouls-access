@@ -1,0 +1,376 @@
+Beacon simulation: 279 legs, 224 without a sticking point, 19.4 km walked. 240 sticking points (36 on the main quest).
+
+  SEAM      16
+  NOTARGET  8
+  VERTICAL  25
+  DETOUR    21
+  COSTLY    37
+  ELEVATOR  9
+  WALL      7
+  NOFOOT    2
+  HEIGHT    33
+  WARP      5
+  PINNED    37
+  FALL      21
+  STUCK     8
+  PARTIAL   2
+  CLIMBWALL 9
+
+== STUCK: 6 places ==
+  (-137.3 -97.8 -27.6) gave up after 6 new routes [11 m from Humanity]
+    1 legs: sub Get the Ring of the Evil Eye, a ring (from Bonfire, the 
+  (-112.2 -66.7 -10.1) gave up after 6 new routes [12 m from Door]
+    1 legs: sub Get the Large Ember, so a blacksmith can upgrade further
+  (1.0 55.2 890.8) gave up after 6 new routes [5 m from Humanity]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, the Pai
+  (202.2 25.1 71.2) gave up after 6 new routes [9 m from Watchtower Basement Key]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (-129.9 -78.3 -16.5) gave up after 6 new routes [10 m from Door]
+    1 legs: sub Get the Key to New Londo Ruins, a key (from Bonfire, the
+  (57.1 -148.1 -17.2) gave up after 6 new routes [1 m from Large Soul of a Nameless Soldier]
+    1 legs: sub Get the Red Tearstone Ring, a ring (from Bonfire, New Lo
+
+== PINNED: 24 places ==
+  MAIN (164.6 -69.6 -16.8) can't get closer to beacon 238 of 264 (1.4 m away, 1.3 m down): walled off [9 m from Grass Crest Shield]
+    1 legs: main 29 Lord Soul: the Four Kings, in the Abyss below New Lo
+  (-137.5 -97.8 -27.6) can't get closer to beacon 75 of 136 (0.7 m away, 1.5 m up): walled off [11 m from Humanity]
+    1 legs: sub Get the Ring of the Evil Eye, a ring (from Bonfire, the 
+  (-112.5 -66.7 -10.1) can't get closer to beacon 40 of 54 (1.0 m away, 0.0 m down): walled off [12 m from Door]
+    1 legs: sub Get the Large Ember, so a blacksmith can upgrade further
+  (-21.7 -49.8 11.5) can't get closer to beacon 50 of 81 (5.8 m away, 11.0 m up): walled off [8 m from Soul of a Lost Undead]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, Undead 
+  (-6.9 -32.9 109.5) can't get closer to beacon 68 of 101 (1.3 m away, 0.3 m down): walled off [19 m from Soul of a Lost Undead]
+    1 legs: sub Get the Undead Asylum F2 West Key, a key (from Bonfire, 
+  (-16.4 49.6 917.7) can't get closer to beacon 39 of 83 (1.2 m away, 11.5 m up): walled off [19 m from Soul of a Brave Warrior]
+    1 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl
+  (1.3 55.2 890.8) can't get closer to beacon 40 of 51 (1.0 m away, 0.4 m up): walled off [5 m from Humanity]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, the Pai
+  (257.3 -3.4 -11.6) can't get closer to beacon 1 of 187 (1.4 m away, 0.1 m up): walled off [0 m from Bonfire, Darkroot Garden]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (181.8 -10.3 20.6) can't get closer to beacon 102 of 188 (0.4 m away, 11.9 m up): walled off [21 m from Boss fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (180.9 -4.3 28.6) can't get closer to beacon 32 of 108 (0.8 m away, 11.6 m up): walled off [12 m from Boss fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (205.2 9.5 66.4) can't get closer to beacon 64 of 97 (2.5 m away, 13.4 m up): walled off [8 m from Fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (202.0 25.2 71.1) can't get closer to beacon 55 of 60 (1.2 m away, 7.8 m up): walled off [9 m from Watchtower Basement Key]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (164.9 -76.6 -55.8) can't get closer to beacon 1 of 241 (3.2 m away, 0.2 m up): walled off [0 m from Bonfire, New Londo Ruins]
+    1 legs: sub Get the Enchanted Ember, so a blacksmith can upgrade fur
+  (-319.0 -235.9 122.3) can't get closer to beacon 2 of 22 (1.0 m away, 0.0 m down): walled off [0 m from Bonfire, the Great Hollow]
+    1 legs: sub Get the Cloranthy Ring, a ring (from Bonfire, the Great 
+  (-130.0 -78.3 -16.2) can't get closer to beacon 92 of 740 (0.9 m away, 0.0 m down): walled off [10 m from Door]
+    1 legs: sub Get the Key to New Londo Ruins, a key (from Bonfire, the
+  (329.7 92.1 254.7) can't get closer to beacon 61 of 117 (1.0 m away, 24.9 m up): walled off
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (329.8 104.3 255.0) can't get closer to beacon 28 of 84 (1.1 m away, 12.7 m up): walled off
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (57.3 -148.1 -17.4) can't get closer to beacon 37 of 91 (1.2 m away, 0.1 m up): walled off [1 m from Large Soul of a Nameless Soldier]
+    2 legs: sub Get the Red Tearstone Ring, a ring (from Bonfire, New Lo ...
+  (85.4 -149.7 14.6) can't get closer to beacon 90 of 96 (1.3 m away, 1.5 m up): walled off [11 m from Very Large Ember]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (349.9 277.6 594.5) can't get closer to beacon 1 of 118 (0.8 m away, 0.0 m down): walled off [0 m from Bonfire, the Duke's Archives]
+    3 legs: sub Get the Large Magic Ember, so a blacksmith can upgrade f ...
+  (63.6 -38.2 -113.3) can't get closer to beacon 3 of 361 (1.2 m away, 0.0 m down): walled off [0 m from Door]
+    1 legs: key Watchtower Basement Key from its door
+  (378.8 270.0 573.0) can't get closer to beacon 4 of 73 (0.7 m away, 0.0 m up): walled off [0 m from Door]
+    1 legs: key Archive Prison Extra Key from its door
+  (424.9 260.0 544.6) can't get closer to beacon 2 of 33 (0.7 m away, 0.0 m up): walled off [0 m from Door]
+    1 legs: key Archive Prison Extra Key from its door
+  (-8.4 208.4 -8.5) can't get closer to beacon 2 of 15 (1.1 m away, 0.0 m down): walled off [0 m from Door]
+    1 legs: key Undead Asylum F2 East Key from its door
+
+== NOTARGET: 6 places ==
+  (-137.3 -97.8 -27.6) walk ended 13.5 m from the target [11 m from Humanity]
+    1 legs: sub Get the Ring of the Evil Eye, a ring (from Bonfire, the 
+  (-112.2 -66.7 -10.1) walk ended 23.6 m from the target [12 m from Door]
+    1 legs: sub Get the Large Ember, so a blacksmith can upgrade further
+  (1.0 55.2 890.8) walk ended 18.5 m from the target [5 m from Humanity]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, the Pai
+  (202.2 25.1 71.2) walk ended 11.4 m from the target [9 m from Watchtower Basement Key]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (-129.9 -78.3 -16.5) walk ended 110.0 m from the target [10 m from Door]
+    1 legs: sub Get the Key to New Londo Ruins, a key (from Bonfire, the
+  (57.1 -148.1 -17.2) walk ended 63.2 m from the target [1 m from Large Soul of a Nameless Soldier]
+    1 legs: sub Get the Red Tearstone Ring, a ring (from Bonfire, New Lo
+
+== PARTIAL: 2 places ==
+  (73.7 -238.5 138.4) route ends 41.7 m from the target [13 m from Bonfire, Blighttown]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (129.0 -310.9 -4.4) route ends 43.6 m from the target
+    1 legs: sub Get the Large Flame Ember, so a blacksmith can upgrade f
+
+== NOFOOT: 2 places ==
+  MAIN (128.5 -236.4 126.4) no way on foot from the step before; before the Lordvessel there's no warping: the player must find Bonfire, Sen's Fortress (7 m from there) [1 m from Bell lever]
+    1 legs: main 25 Climb Sen's Fortress / Climb Sen's Fortress and defe
+  MAIN (83.5 82.0 255.0) no way on foot from the step before; before the Lordvessel there's no warping: the player must find Bonfire, Anor Londo (88 m from there) [1 m from Boss fog wall]
+    1 legs: main 26 Anor Londo: receive the Lordvessel / Cross Anor Lond
+
+== CLIMBWALL: 9 places ==
+  (-285.2 -136.9 53.6) the only way on climbs 4.2 m up a wall the mesh joins (flags 1000) [5 m from Iaito]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (-99.3 -69.7 -16.5) the only way on climbs 2.9 m up a wall the mesh joins (flags 1000) [9 m from Door]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (-111.1 -50.2 -34.4) the only way on climbs 9.9 m up a wall the mesh joins (flags 1000) [20 m from Creature, you can talk]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (-110.4 -40.2 -36.3) the only way on climbs 6.6 m up a wall the mesh joins (flags 1000) [11 m from Creature, you can talk]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (50.5 -157.9 196.3) the only way on climbs 2.6 m up a wall the mesh joins (flags 1000) [3 m from Soul of a Proud Knight]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (45.2 -157.5 129.9) the only way on climbs 4.0 m up a wall the mesh joins (flags 1000) [4 m from Bonfire, the Catacombs]
+    1 legs: sub Get the Large Divine Ember, so a blacksmith can upgrade 
+  (122.2 -310.9 -12.7) the only way on climbs 26.6 m up a wall the mesh joins (flags 8000)
+    1 legs: sub Get the Large Flame Ember, so a blacksmith can upgrade f
+  (104.4 -278.7 -4.8) the only way on climbs 96.3 m up a wall the mesh joins (flags 4000)
+    1 legs: sub Get the Large Flame Ember, so a blacksmith can upgrade f
+  (48.0 -164.9 54.2) the only way on climbs 7.6 m up a wall the mesh joins (flags 1000) [12 m from Transient Curse x2]
+    1 legs: sub Get the Large Flame Ember, so a blacksmith can upgrade f
+
+== FALL: 11 places ==
+  MAIN (67.1 -164.0 111.7) falls 3.0 m off an edge without a Drop label [7 m from Large Soul of a Proud Knight]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  (-25.8 -33.6 8.2) falls 16.2 m off an edge without a Drop label (deadly) [11 m from Soul of a Lost Undead]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, Undead 
+  (-18.7 55.6 909.3) falls 6.0 m off an edge without a Drop label [13 m from Soul of a Brave Warrior]
+    1 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl
+  (178.9 -1.3 23.3) falls 9.0 m off an edge without a Drop label [11 m from Boss fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (185.4 4.4 25.1) falls 11.3 m off an edge without a Drop label [8 m from Boss fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (203.1 20.0 63.9) falls 12.0 m off an edge without a Drop label [13 m from Fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (198.6 27.4 66.7) falls 10.2 m off an edge without a Drop label [6 m from Watchtower Basement Key]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (202.4 33.0 71.2) falls 7.9 m off an edge without a Drop label [5 m from Watchtower Basement Key]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (341.7 112.8 252.7) falls 14.9 m off an edge without a Drop label
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (330.0 104.0 254.3) falls 12.0 m off an edge without a Drop label
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (301.0 346.7 548.1) falls 56.2 m off an edge without a Drop label (deadly) [17 m from Lever]
+    1 legs: sub Get the Large Magic Ember, so a blacksmith can upgrade f
+
+== HEIGHT: 13 places ==
+  MAIN (-99.2 -68.8 -15.3) beacon 34 is 2.1 m below the ground [10 m from Door]
+    2 legs: main 21 Ring the second Bell of Awakening, below Blighttown  ...
+  MAIN (69.0 -166.6 112.6) beacon 65 is 2.6 m below the ground [5 m from Large Soul of a Proud Knight]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  (-25.6 -33.5 8.8) beacon 46 is 16.3 m above the ground [11 m from Soul of a Lost Undead]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, Undead 
+  (-18.5 55.7 909.0) beacon 22 is 6.1 m above the ground [13 m from Soul of a Brave Warrior]
+    3 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl ...
+  (-16.4 60.8 915.6) beacon 31 is 11.2 m above the ground [9 m from Soul of a Brave Warrior]
+    1 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl
+  (178.9 -1.3 22.3) beacon 100 is 9.1 m above the ground [12 m from Boss fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (184.2 4.9 26.4) beacon 30 is 11.3 m above the ground [6 m from Boss fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (203.9 20.0 64.0) beacon 62 is 12.0 m above the ground [13 m from Fog wall]
+    3 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (198.8 27.4 65.9) beacon 41 is 10.2 m above the ground [6 m from Watchtower Basement Key]
+    6 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (206.4 31.1 68.3) beacon 49 is 8.3 m above the ground [7 m from Watchtower Basement Key]
+    6 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (123.5 44.0 284.0) beacon 62 is 2.3 m below the ground [13 m from Ring of Steel Protection]
+    1 legs: sub Get the Ring of Steel Protection, a ring (from Bonfire, 
+  (340.2 114.2 250.5) beacon 55 is 15.0 m above the ground
+    2 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo) ...
+  (332.4 117.0 252.4) beacon 59 is 13.9 m above the ground
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+
+== WALL: 6 places ==
+  MAIN (17.1 47.0 75.5) slides along a wall or ledge for 2 m heading for beacon 57 [1 m from Boss fog wall]
+    1 legs: main 19 Ring the second Bell of Awakening, below Blighttown 
+  (-137.3 -97.8 -27.7) slides along a wall or ledge for 2 m heading for beacon 12 [11 m from Humanity]
+    1 legs: sub Get the Ring of the Evil Eye, a ring (from Bonfire, the 
+  (-112.2 -66.7 -10.2) slides along a wall or ledge for 2 m heading for beacon 5 [12 m from Door]
+    1 legs: sub Get the Large Ember, so a blacksmith can upgrade further
+  (-16.6 49.6 912.6) slides along a wall or ledge for 2 m heading for beacon 30 [16 m from Soul of a Proud Knight]
+    2 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl ...
+  (330.1 104.2 255.0) slides along a wall or ledge for 2 m heading for beacon 28
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (88.5 -148.2 15.3) slides along a wall or ledge for 2 m heading for beacon 12 [11 m from Very Large Ember]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+
+== SEAM: 8 places ==
+  MAIN (17.3 46.9 75.2) steps onto cell 6292 not joined to cell 6363 [1 m from Boss fog wall]
+    1 legs: main 19 Ring the second Bell of Awakening, below Blighttown 
+  MAIN (65.7 -164.0 112.5) steps onto cell 43337 not joined to cell 43262 [7 m from Large Soul of a Proud Knight]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  (-16.6 49.6 906.9) steps onto cell 14559 not joined to cell 14559 [14 m from Soul of a Proud Knight]
+    2 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl ...
+  (-16.6 49.6 913.0) steps onto cell 14681 not joined to cell 14681 [16 m from Soul of a Proud Knight]
+    2 legs: sub Get the Annex Key, a key (from Bonfire, the Painted Worl ...
+  (206.4 22.8 68.4) steps onto cell 28926 not joined to cell 28923 [12 m from Watchtower Basement Key]
+    6 legs: sub Optional boss: Moonlight Butterfly (from Bonfire, Darkro ...
+  (334.3 102.0 250.8) steps onto cell 62286 not joined to cell 62286
+    2 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo) ...
+  (330.0 92.0 254.4) steps onto cell 62344 not joined to cell 62344
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (330.1 104.2 254.9) steps onto cell 62282 not joined to cell 62282
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+
+== VERTICAL: 22 places ==
+  MAIN (3.9 209.1 -30.6) down 9 m over 6 upright cells, flags 1000 (not a known ladder) [4 m from Boss fog wall]
+    1 legs: main 08 Escape the Northern Undead Asylum / Walk off the led
+  MAIN (-284.4 -133.4 53.0) down 3 m over 4 upright cells, flags 1000 (not a known ladder) [3 m from Iaito]
+    1 legs: main 22 Ring the second Bell of Awakening, below Blighttown 
+  MAIN (580.8 154.9 269.7) down 6 m over 2 upright cells, flags 1000 (not a known ladder) [13 m from Fog wall]
+    1 legs: main 26 Anor Londo: receive the Lordvessel / Cross Anor Lond
+  MAIN (75.7 -152.3 -24.5) down 4 m over 2 upright cells, flags 1000 (not a known ladder) [13 m from Green Titanite Shard]
+    1 legs: main 30 Lord Soul: the Four Kings, in the Abyss below New Lo
+  MAIN (47.4 -160.2 167.2) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [22 m from Pinwheel]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  MAIN (65.3 -202.2 30.8) down 2 m over 2 upright cells, flags 8000 (not a known ladder) [17 m from White Titanite Chunk]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  MAIN (75.8 -211.7 19.5) down 3 m over 4 upright cells, flags 8000 (not a known ladder) [6 m from White Titanite Chunk]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  (-138.6 -86.7 -27.5) down 9 m over 4 upright cells, flags 1000 (not a known ladder) [11 m from Spider Shield]
+    1 legs: sub Get the Ring of the Evil Eye, a ring (from Bonfire, the 
+  (-4.1 -12.2 -90.0) down 2 m over 2 upright cells, flags 8000 (not a known ladder) [5 m from Blue Tearstone Ring]
+    1 legs: sub Get the Blue Tearstone Ring, a ring (from Bonfire, Undea
+  (62.9 -128.1 248.4) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [15 m from Fog wall]
+    1 legs: sub Get the Darkmoon Seance Ring, a ring (from Bonfire, the 
+  (87.9 -204.8 28.6) down 2 m over 2 upright cells, flags 1000 (not a known ladder) [4 m from Soul of a Brave Warrior]
+    1 legs: sub Get the Covetous Silver Serpent Ring, a ring (from Bonfi
+  (-326.4 -247.6 109.2) down 6 m over 2 upright cells, flags 8000 (not a known ladder) [12 m from Cloranthy Ring]
+    1 legs: sub Get the Cloranthy Ring, a ring (from Bonfire, the Great 
+  (74.7 52.7 276.7) down 2 m over 2 upright cells, flags 1000 (not a known ladder) [16 m from Fog wall]
+    3 legs: sub Get the Slumbering Dragoncrest Ring, a ring (from Bonfir ...
+  (96.2 44.0 288.0) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [7 m from Large Soul of a Proud Knight]
+    1 legs: sub Get the Slumbering Dragoncrest Ring, a ring (from Bonfir
+  (124.1 44.9 284.0) down 2 m over 2 upright cells, flags 1000 (not a known ladder) [13 m from Ring of Steel Protection]
+    1 legs: sub Get the Ring of Steel Protection, a ring (from Bonfire, 
+  (66.0 76.1 275.6) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [13 m from Large Titanite Shard x2]
+    2 legs: sub Get the Flame Stoneplate Ring, a ring (from Bonfire, Sen ...
+  (425.4 51.5 254.3) down 21 m over 6 upright cells, flags C000 (not a known ladder) [12 m from Boss fog wall]
+    1 legs: sub Optional boss: Dark Sun Gwyndolin (from Bonfire, Anor Lo
+  (98.8 -149.5 41.2) down 7 m over 8 upright cells, flags 4001 (not a known ladder) [10 m from Parrying Dagger]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (379.0 266.3 569.3) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [5 m from Door]
+    1 legs: sub Get the Archive Tower Giant Door Key, a key (from Bonfir
+  (383.5 256.8 548.4) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [14 m from Bonfire, the Duke's Archives]
+    1 legs: sub Get the Archive Tower Giant Door Key, a key (from Bonfir
+  (384.7 248.1 551.8) down 3 m over 2 upright cells, flags 1000 (not a known ladder) [8 m from Lever]
+    1 legs: sub Get the Archive Tower Giant Door Key, a key (from Bonfir
+  (4.6 192.0 -26.2) down 5 m over 2 upright cells, flags 3000 (not a known ladder) [7 m from Asylum Demon]
+    1 legs: sub Optional boss: Stray Demon (from Bonfire, the Northern U
+
+== COSTLY: 28 places ==
+  MAIN (-280.7 -128.8 49.0) cell flags 8000 [8 m from Iaito]
+    1 legs: main 22 Ring the second Bell of Awakening, below Blighttown 
+  MAIN (-207.1 -136.4 87.8) walks onto cell flags 3000 [17 m from Soul of a Proud Knight]
+    1 legs: main 23 Ring the second Bell of Awakening, below Blighttown 
+  MAIN (271.5 -15.1 -210.7) cell flags 0000
+    1 legs: main 29 Lord Soul: the Four Kings, in the Abyss below New Lo
+  MAIN (66.1 -162.1 111.4) cell flags 8000 [9 m from Large Soul of a Proud Knight]
+    2 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants ...
+  MAIN (-84.2 -253.4 -32.1) cell flags 1000 [8 m from Pinwheel]
+    1 legs: main 32 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  MAIN (526.0 -439.2 399.4) cell flags 4000
+    2 legs: main 34 Lord Soul: the Bed of Chaos, in Lost Izalith / Go th ...
+  MAIN (522.3 -435.0 395.9) cell flags 1000
+    1 legs: main 34 Lord Soul: the Bed of Chaos, in Lost Izalith / Go th
+  (-5.2 -10.0 -89.1) cell flags 8000 [7 m from Blue Tearstone Ring]
+    1 legs: sub Get the Blue Tearstone Ring, a ring (from Bonfire, Undea
+  (-24.0 -38.1 113.7) cell flags 1000 [15 m from Homeward Bone x6]
+    2 legs: sub Get the Undead Asylum F2 West Key, a key (from Bonfire,  ...
+  (-33.7 55.2 891.5) cell flags 0000 [12 m from Dark Ember]
+    1 legs: sub Get the Dark Ember, so a blacksmith can upgrade further 
+  (-326.0 -241.8 108.9) cell flags 8000 [16 m from Bonfire, the Great Hollow]
+    1 legs: sub Get the Cloranthy Ring, a ring (from Bonfire, the Great 
+  (-11.0 -28.4 -86.3) cell flags 4000 [12 m from Door]
+    1 legs: sub Get the Key to New Londo Ruins, a key (from Bonfire, the
+  (95.8 73.0 287.6) cell flags 8000 [18 m from Sniper Crossbow]
+    1 legs: sub Get the Cage Key, a key (from Bonfire, Sen's Fortress)
+  (61.2 -143.8 20.7) cell flags 0001 [12 m from Rare Ring of Sacrifice]
+    3 legs: sub Get the Rare Ring of Sacrifice, a ring (from Bonfire, Ne ...
+  (58.0 -139.9 16.5) cell flags 0001 [6 m from Rare Ring of Sacrifice]
+    1 legs: sub Get the Rare Ring of Sacrifice, a ring (from Bonfire, Ne
+  (53.1 -152.0 4.5) walks onto cell flags 0001 [4 m from Cursebite Ring]
+    1 legs: sub Get the Cursebite Ring, a ring (from Bonfire, New Londo 
+  (65.9 -152.0 -8.5) walks onto cell flags 0001 [5 m from Soul of a Proud Knight]
+    2 legs: sub Get the Red Tearstone Ring, a ring (from Bonfire, New Lo ...
+  (66.6 -152.0 -15.1) walks onto cell flags 0001 [10 m from Soul of a Proud Knight]
+    2 legs: sub Get the Red Tearstone Ring, a ring (from Bonfire, New Lo ...
+  (96.8 -148.1 46.9) cell flags 0001 [10 m from Fog wall]
+    3 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu ...
+  (95.9 -158.1 36.2) cell flags 0001 [5 m from Soul of a Brave Warrior]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (56.0 -142.4 29.5) walks onto cell flags 0001 [8 m from Bonfire, New Londo Ruins]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (103.9 -158.1 44.0) walks onto cell flags 0001 [7 m from Humanity]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (96.7 -158.1 48.7) walks onto cell flags 0001 [7 m from Humanity]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (310.6 362.6 549.7) cell flags 0800 [7 m from Lever]
+    1 legs: sub Get the Large Magic Ember, so a blacksmith can upgrade f
+  (5.2 197.5 -24.4) cell flags 6000 [6 m from Asylum Demon]
+    1 legs: sub Optional boss: Stray Demon (from Bonfire, the Northern U
+  (191.4 -14.5 -111.0) cell flags 0000
+    1 legs: key Watchtower Basement Key from its door
+  (250.1 -3.9 -19.2) cell flags 0000 [10 m from Bonfire, Darkroot Garden]
+    1 legs: key Watchtower Basement Key from its door
+  (64.1 -146.9 8.8) walks onto cell flags 2001 [12 m from Person, you can talk]
+    1 legs: key Key to the Seal from its door
+
+== DETOUR: 16 places ==
+  MAIN (10.7 75.5 135.8) route 643 m for 210 m straight [1 m from Bell lever]
+    1 legs: main 19 Ring the second Bell of Awakening, below Blighttown 
+  MAIN (-111.4 -54.2 -5.4) route 330 m for 72 m straight [1 m from Bonfire, the Depths]
+    2 legs: main 21 Ring the second Bell of Awakening, below Blighttown  ...
+  (-120.5 -74.1 12.2) route 212 m for 57 m straight [0 m from Bonfire, the Depths]
+    1 legs: sub Get the Ring of the Evil Eye, a ring (from Bonfire, the 
+  (-42.9 -21.8 -33.6) route 152 m for 42 m straight [0 m from Bonfire, Undead Burg]
+    1 legs: sub Get the Ring of Sacrifice, a ring (from Bonfire, Undead 
+  (257.5 -3.3 -11.8) route 254 m for 76 m straight [0 m from Bonfire, Darkroot Garden]
+    1 legs: sub Get the Wolf Ring, a ring (from Bonfire, Darkroot Garden
+  (165.0 -76.7 -56.0) route 528 m for 147 m straight [0 m from Bonfire, New Londo Ruins]
+    1 legs: sub Get the Enchanted Ember, so a blacksmith can upgrade fur
+  (49.0 -111.9 301.5) route 156 m for 30 m straight [0 m from Bonfire, the Catacombs]
+    1 legs: sub Get the Darkmoon Seance Ring, a ring (from Bonfire, the 
+  (-171.0 -100.2 2.6) route 1605 m for 77 m straight [0 m from Bonfire, the Depths]
+    1 legs: sub Get the Key to New Londo Ruins, a key (from Bonfire, the
+  (455.6 -380.0 169.3) route 1050 m for 144 m straight [0 m from Bonfire, Lost Izalith]
+    2 legs: sub Optional boss: Ceaseless Discharge (from Bonfire, Lost I ...
+  (72.5 60.0 301.3) route 155 m for 49 m straight [0 m from Bonfire, Sen's Fortress]
+    3 legs: sub Get the Slumbering Dragoncrest Ring, a ring (from Bonfir ...
+  (78.0 82.2 255.0) route 175 m for 33 m straight [0 m from Bonfire, Sen's Fortress]
+    2 legs: sub Get the Flame Stoneplate Ring, a ring (from Bonfire, Sen ...
+  (392.0 69.8 255.0) route 349 m for 108 m straight [0 m from Bonfire, Anor Londo]
+    1 legs: sub Get the Hawk Ring, a ring (from Bonfire, Anor Londo)
+  (50.1 -142.4 34.4) route 173 m for 33 m straight [0 m from Bonfire, New Londo Ruins]
+    1 legs: sub Get the Very Large Ember, so a blacksmith can upgrade fu
+  (-121.2 -74.1 -13.0) route 164 m for 22 m straight [0 m from Door]
+    1 legs: key Sewer Chamber Key from its door
+  (63.5 -38.2 -113.6) route 715 m for 237 m straight [0 m from Door]
+    1 legs: key Watchtower Basement Key from its door
+  (372.8 229.6 532.8) route 472 m for 114 m straight [0 m from Door]
+    1 legs: key Archive Tower Giant Cell Key from its door
+
+== ELEVATOR: 6 places ==
+  MAIN (-6.7 28.5 106.7) rides Firelink Shrine to Undead Parish [17 m from Humanity]
+    2 legs: main 19 Ring the second Bell of Awakening, below Blighttown  ...
+  MAIN (-6.7 21.0 106.7) rides Firelink Shrine to Undead Parish [22 m from Humanity]
+    2 legs: main 19 Ring the second Bell of Awakening, below Blighttown  ...
+  MAIN (175.4 -78.5 -83.5) rides New Londo Ruins to Darkroot Garden [3 m from Elevator lever]
+    2 legs: main 30 Lord Soul: the Four Kings, in the Abyss below New Lo ...
+  MAIN (94.1 -170.4 -28.1) rides New Londo Ruins, the floodgate [5 m from Elevator lever]
+    1 legs: main 30 Lord Soul: the Four Kings, in the Abyss below New Lo
+  (91.9 -151.2 -27.7) rides New Londo Ruins, the floodgate [6 m from Elevator lever]
+    1 legs: sub Get the Red Tearstone Ring, a ring (from Bonfire, New Lo
+  (303.2 288.6 545.8) rides the Duke's Archives, the tower elevator [4 m from Lever]
+    1 legs: sub Get the Large Magic Ember, so a blacksmith can upgrade f
+
+== WARP: 5 places ==
+  MAIN (576.5 142.6 266.7) far on foot; the guide says to warp to Bonfire, Darkroot Basin (52 m from there) [1 m from Fog wall]
+    1 legs: main 28 Lord Soul: the Four Kings, in the Abyss below New Lo
+  MAIN (80.6 -163.2 -1.5) far on foot; the guide says to warp to Bonfire, the Catacombs (84 m from there) [1 m from Boss fog wall]
+    1 legs: main 31 Lord Soul: Gravelord Nito, in the Tomb of the Giants
+  MAIN (-111.1 -249.0 -33.7) no way on foot from the step before; the guide says to warp to Bonfire, the Crystal Cave (53 m from there) [1 m from Boss fog wall]
+    1 legs: main 33 Lord Soul: Seath the Scaleless, in the Crystal Cave 
+  MAIN (134.5 136.3 830.8) no way on foot from the step before; the guide says to warp to Bonfire, Lost Izalith (195 m from there) [1 m from Boss fog wall]
+    1 legs: main 34 Lord Soul: the Bed of Chaos, in Lost Izalith / Go th
+  MAIN (454.7 -363.5 338.4) no way on foot from the step before; the guide says to warp to Bonfire, the Kiln of the First Flame (39 m from there) [1 m from Boss fog wall]
+    1 legs: main 35 Link the fire: defeat Gwyn, Lord of Cinder / Go down
+
