@@ -65,4 +65,3 @@ install-log.json
 *.rar
 vendor/
 
-data/*.bin
